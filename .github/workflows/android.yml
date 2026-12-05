@@ -1,0 +1,7 @@
+Winlator-AI/
+├── .github/
+│   └── workflows/
+│       └── android.yml
+├── app/
+├── build.gradle
+└── settings.gradle
